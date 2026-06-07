@@ -1,0 +1,27 @@
+{
+  "name": "spec-mcp",
+  "version": "0.1.0",
+  "description": "Generate a working MCP server from an OpenAPI 3.x spec in seconds",
+  "type": "module",
+  "bin": {
+    "spec-mcp": "bin/spec-mcp.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "demo": "tsx src/cli.ts --demo"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "js-yaml": "^4.1.0",
+    "tsx": "^4.19.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
